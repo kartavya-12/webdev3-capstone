@@ -2,8 +2,8 @@
 *Botanical Pixel Bazaar — Full-Stack Kawaii-Meets-Y2K E-Commerce Application*
 
 **Web Development 3 – Capstone Project**  
-*Live Production Deployment:* [https://whimsicart-prachiaswals-projects.vercel.app](https://whimsicart-prachiaswals-projects.vercel.app)  
-*Live Backend API:* [https://websem3-capstone.onrender.com/api](https://websem3-capstone.onrender.com/api)
+*Author / Developer:* Kartavya ([@kartavya-12](https://github.com/kartavya-12))  
+*Repository:* [https://github.com/kartavya-12/webdev3-capstone](https://github.com/kartavya-12/webdev3-capstone)
 
 ---
 
@@ -83,7 +83,7 @@ cd whimsicart
 Create `server/.env` with the following variables:
 ```env
 PORT=5000
-MONGO_URI=mongodb+srv://prachiaswal15_db_user:Prachi12Aswal@cluster0.s6kabvn.mongodb.net/whimsicart?retryWrites=true&w=majority
+MONGO_URI=mongodb+srv://<db_user>:<db_password>@cluster0.mongodb.net/whimsicart?retryWrites=true&w=majority
 JWT_ACCESS_SECRET=2f5885df9dc8ba9c4b876450cf9b0295
 JWT_REFRESH_SECRET=9a4c71e8b3d2f056a1c9e472d8b3f601
 JWT_ACCESS_EXPIRES=15m
